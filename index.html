@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FITNESS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="css/owl.carousel (1).css">
+    <link rel="stylesheet" href="css/owl.theme.green (1).css">
+    <script src="js/jquery.min (1).js"></script>
+    <script src="js/owl.carousel.min (1).js"></script>
+    <!-- <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script> -->
+</head>
+<body style="background-color: rgb(241, 241, 241);">
+      <nav class="navbar navbar-light bg-light" style="border-bottom: 2px solid rgb(231, 231, 231);">
+        <div class="container-fluid">
+          <a href="#" class="navbar-brand ms-5" style="color: rgb(46, 173, 182); font-size: 4vh;"><strong>FITNESS</strong></a>
+          <form class="d-flex">
+            <div style="height: 25px; width: 27px; ">
+                <!-- <i class="fa-solid fa-magnifying-glass" style="color: #000000; padding-top: 7px; font-size: 3vh; color: gray; background-color: white; border-top-left-radius: 4px; border-bottom-left-radius: 4px;"></i> -->
+                <img src="./imgs/5-55201_search-icon-png-grey.png" alt="" height="100%" width="100%">
+            </div>
+            <input type="search" placeholder="    Search for products and brands.." aria-label="Search" style="width: 50vw; border: none; border-top-right-radius:4px ;border-bottom-right-radius: 4px;border-top-left-radius: 0px; border-bottom-left-radius: 0px; background-color: rgb(231, 231, 231);">
+            
+          </form>
+          <div style="padding: 2vh;">
+              <button class="me-4" style="padding: 1vh 2vw; background-color: rgb(46, 173, 182); border: none; color: white; border-radius: 4px;"><strong>Login</strong></button>
+              <a href="">
+              <i class="fa-solid fa-cart-shopping me-5" id="gif"></i>
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top" style="padding-left: 25vw; z-index: 10;">
+        <div class="container-fluid">
+          <!-- <a class="navbar-brand ms-5" href="#">Navbar</a> -->
+          <!-- <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button> -->
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item dropdown">
+                    <button>
+                        <a class="nav-link active dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                          Shop by Category
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li class="l1"><a class="dropdown-item" href="#">Sports Nutrition</a></li>
+                            <li class="l1"><a class="dropdown-item" href="#">Vitamins and Supplements</a></li>
+                            <li class="l1"><a class="dropdown-item" href="#">Ayurveda and Herbs</a></li>
+                            <li class="l1"><a class="dropdown-item" href="#">Health Food and Drinks</a></li>
+                            <li class="l1"><a class="dropdown-item" href="#">Fitness</a></li>
+                            <li class="l1"><a class="dropdown-item" href="#">Wellness</a></li>
+                          </ul>
+                      </li>
+                    </button>
+                    
+              <li class="nav-item">
+                <a class="nav-link active ms-lg-5" aria-current="page" href="#">About Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active ms-lg-5" href="#">Offer Zone</a>
+              </li>
+              
+              <li class="nav-item">
+                <a class="nav-link active ms-lg-5" href="#" tabindex="-1" aria-disabled="true">Customer Support</a>
+              </li>
+            </ul>
+            
+          </div>
+        </div>
+      </nav>
+
+      <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4" aria-label="Slide 5"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="5" aria-label="Slide 6"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <a href=""><img src="./imgs/1 i1.webp" class="d-block w-100" alt="..."></a>
+          </div>
+          <div class="carousel-item">
+            <a href=""><img src="./imgs/1 i2.webp" class="d-block w-100" alt="..."></a>
+          </div>
+          <div class="carousel-item">
+            <a href=""><img src="./imgs/1 i3.webp" class="d-block w-100" alt="..."></a>
+          </div>
+          <div class="carousel-item">
+            <a href=""><img src="./imgs/1 i4.webp" class="d-block w-100" alt="..."></a>
+          </div>
+          <div class="carousel-item">
+            <a href=""><img src="./imgs/1 i5.webp" class="d-block w-100" alt="..."></a>
+          </div>
+          <div class="carousel-item">
+            <a href=""><img src="./imgs/1 i6.webp" class="d-block w-100" alt="..."></a>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+
+      <section class="s1">
+        <h3>Price Slash Alert</h3>
+        <div class="row r1">
+            <div class="col-md-3" style="margin: 0%;"><a href="">
+                <div class="card" >
+                    <div style="text-align: center; padding: 5vh 0; background-color: rgb(231, 231, 231); position: relative; margin-bottom: 3vh;">
+                        <img src="./imgs/deal1.webp" class="card-img-top get" alt="..." style=" width: 10vw; filter: invert(10%);" id="get">
+                    </div>
+                    <i class="fa-solid fa-heart hert" ></i>
+                    <i class="fa-solid fa-heart hrt" ></i>
+                    <!-- <i class="fa-regular fa-heart bh" style="color: #6e6e6e; font-size: 3.5vh; position: absolute; top: 1vw; right: 1vw;"></i> -->
+  <div class="card-body" style="padding: 0 2vw; ">
+    <p class="card-text">Lorem ipsum dolor sit amet em ipsum dolor sit amet</p>
+    <h5 class="card-title">₹3999</h5>
+    <h6 class="hin">₹8347</h6>
+    <p class="pinl">52% off</p>
+    <div>
+      <a href="#" class="btn btn-light " id="fgh" style="width: auto; color: orange; background-color: rgb(250,190,100,0.09); border: 1px solid orange; margin: 4vh 0; padding: 1vh 3vw;">
+        <i class="fa-solid fa-cart-shopping me-2 " id="car"></i><strong class="dgp">Add to Cart</strong></a>
+      </div>
+  </div>
+</div></a>
+            </div>
+            <div class="col-md-3" style="margin: 0%;"><a href="">
+                <div class="card" >
+                    <div style="text-align: center; padding: 5vh 0; background-color: rgb(231, 231, 231); position: relative; margin-bottom: 3vh;">
+                        <img src="./imgs/deal2.webp" class="card-img-top get" alt="..." style=" width: 10vw; filter: invert(10%);" id="get">
+                    </div>
+                    <i class="fa-solid fa-heart hert" ></i>
+                    <i class="fa-solid fa-heart hrt" ></i>
+                    <!-- <i class="fa-regular fa-heart bh" style="color: #6e6e6e; font-size: 3.5vh; position: absolute; top: 1vw; right: 1vw;"></i> -->
+  <div class="card-body" style="padding: 0 2vw; ">
+    <p class="card-text">Lorem ipsum dolor sit amet em ipsum dolor sit amet</p>
+    <h5 class="card-title">₹499</h5>
+    <h6 class="hin">₹1000</h6>
+    <p class="pinl">50% off</p>
+    <div>
+      <a href="#" class="btn btn-light " id="fgh" style="width: auto; color: orange; background-color: rgb(250,190,100,0.09); border: 1px solid orange; margin: 4vh 0; padding: 1vh 3vw;">
+        <i class="fa-solid fa-cart-shopping me-2 " id="car"></i><strong class="dgp">Add to Cart</strong></a>
+      </div>
+  </div>
+</div></a>
+            </div>
+            <div class="col-md-3" style="margin: 0%;"><a href="">
+                <div class="card" >
+                    <div style="text-align: center; padding: 5vh 0; background-color: rgb(231, 231, 231); position: relative; margin-bottom: 3vh;">
+                        <img src="./imgs/deal3.webp" class="card-img-top get" alt="..." style=" width: 10vw; filter: invert(10%);" id="get">
+                    </div>
+                    <i class="fa-solid fa-heart hert" ></i>
+                    <i class="fa-solid fa-heart hrt" ></i>
+                    <!-- <i class="fa-regular fa-heart bh" style="color: #6e6e6e; font-size: 3.5vh; position: absolute; top: 1vw; right: 1vw;"></i> -->
+  <div class="card-body" style="padding: 0 2vw; ">
+    <p class="card-text">Lorem ipsum dolor sit amet em ipsum dolor sit amet</p>
+    <h5 class="card-title">₹1099</h5>
+    <h6 class="hin">₹2376</h6>
+    <p class="pinl">53% off</p>
+    <div>
+      <a href="#" class="btn btn-light " id="fgh" style="width: auto; color: orange; background-color: rgb(250,190,100,0.09); border: 1px solid orange; margin: 4vh 0; padding: 1vh 3vw;">
+        <i class="fa-solid fa-cart-shopping me-2 "  id="car"></i><strong class="dgp">Add to Cart</strong></a>
+      </div>
+  </div>
+</div></a>
+            </div>
+            <div class="col-md-3" style="margin: 0%;"><a href="">
+                <div class="card" >
+                    <div style="text-align: center; padding: 5vh 0; background-color: rgb(231, 231, 231); position: relative; margin-bottom: 3vh;">
+                        <img src="./imgs/deal4.webp" class="card-img-top get" alt="..." style=" width: 10vw; filter: invert(10%);" id="get">
+                    </div>
+                    <i class="fa-solid fa-heart hert" ></i>
+                    <i class="fa-solid fa-heart hrt" ></i>
+                    <!-- <i class="fa-regular fa-heart bh" style="color: #6e6e6e; font-size: 3.5vh; position: absolute; top: 1vw; right: 1vw;"></i> -->
+  <div class="card-body" style="padding: 0 2vw; ">
+    <p class="card-text">Lorem ipsum dolor sit amet em ipsum dolor sit amet</p>
+    <h5 class="card-title">₹1099</h5>
+    <h6 class="hin">₹1985</h6>
+    <p class="pinl">44% off</p>
+    <div>
+      <a href="#" class="btn btn-light " id="fgh" style="width: auto; color: orange; background-color: rgb(250,190,100,0.09); border: 1px solid orange; margin: 4vh 0; padding: 1vh 3vw; ">
+        <i class="fa-solid fa-cart-shopping me-2 "  id="car"></i><strong class="dgp">Add to Cart</strong></a>
+      </div>
+  </div>
+</div></a>
+            </div>
+        </div>
+      </section>      
+
+      <section class="s2">
+        <div class="row r2">
+          <div class="col-md-3 divm"><a href=""><img src="./imgs/i1.webp" alt="" class="divm1"></a></div>
+          <div class="col-md-3 divm"><a href=""><img src="./imgs/i2.webp" alt="" class="divm2"></a></div>
+          <div class="col-md-3 divm"><a href=""><img src="./imgs/i3.webp" alt="" class="divm3"></a></div>
+          <div class="col-md-3 divm"><a href=""><img src="./imgs/i4.webp" alt="" class="divm4"></a></div>
+        </div>
+      </section>
+
+      <section class="s3">
+        <h3>Wellness Supplements</h3>
+        <div class="row r3">
+          <div class="col-md-3 e"><a href=""><img src="./imgs/ii1.webp" alt="" class="e1"></a></div>
+          <div class="col-md-3 e"><a href=""><img src="./imgs/ii2.webp" alt="" class="e2"></a></div>
+          <div class="col-md-3 e"><a href=""><img src="./imgs/ii3.webp" alt="" class="e3"></a></div>
+          <div class="col-md-3 e"><a href=""><img src="./imgs/ii4.webp" alt="" class="e4"></a></div>
+        </div>
+      </section>
+
+      <section class="s4">
+        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+          </div>
+          <div class="carousel-inner brd">
+            <div class="carousel-item active">
+              <a href=""><img src="./imgs/ci1.webp" class="d-block w-100" alt="..."></a>
+            </div>
+            <div class="carousel-item">
+              <a href=""><img src="./imgs/ci2.webp" class="d-block w-100" alt="..."></a>
+            </div>
+            <div class="carousel-item">
+              <a href=""><img src="./imgs/ci3.webp" class="d-block w-100" alt="..."></a>
+            </div>
+            <div class="carousel-item">
+              <a href=""><img src="./imgs/ci4.webp" class="d-block w-100" alt="..."></a>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev" >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next" >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="s5">
+        <h3>Brand Range</h3>
+        <div class="owl-carousel owl-theme">
+          <div class="item"><a href=""><img src="./imgs/br1.webp" alt="" ></a></div>
+          <div class="item"><a href=""><img src="./imgs/br2.webp" alt="" ></a></div>
+          <div class="item"><a href=""><img src="./imgs/br3.webp" alt="" ></a></div>
+          <div class="item"><a href=""><img src="./imgs/br4.webp" alt="" ></a></div>
+          <div class="item"><a href=""><img src="./imgs/br5.webp" alt="" ></a></div>
+          <div class="item"><a href=""><img src="./imgs/br6.webp" alt="" ></a></div>
+          <div class="item"><a href=""><img src="./imgs/br7.webp" alt="" ></a></div>
+          <div class="item"><a href=""><img src="./imgs/br8.webp" alt="" ></a></div>
+          <div class="item"><a href=""><img src="./imgs/br9.webp" alt="" ></a></div>
+      </div>      
+      </section>
+
+      <section class="s6">
+        <h3>Why Opt us?</h3>
+        <div class="row">
+          <div class="col-md-4">
+            <img src="./imgs/icon1.webp" alt="" class="iii">
+            <h6 class="hhh">Wide range of Nutritional products</h6>
+            <p class="ppp">One-stop fitness and health destination</p>
+          </div>
+          <div class="col-md-4">
+            <img src="./imgs/icon2.webp" alt="" class="iii">
+            <h6 class="hhh">100% Original & Authentic</h6>
+            <p class="ppp">Tight control on sourcing and distribution</p>
+          </div>
+          <div class="col-md-4">
+            <img src="./imgs/icon3.webp" alt="" class="iii">
+            <h6 class="hhh">Guide to Fit and Healthy Lifestyle</h6>
+            <p class="ppp">Your true partner in health & wellness journey</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="s7">
+        <div class="container">
+          <div class="row align-items-start">
+            <div class="col">
+              <a href=""><h1 style="color: rgb(46, 173, 182); font-size: 8vh; margin-top: 2vh; border: 4px double rgb(46, 173, 182); padding: 5px; text-align: center;">FITNESS</h1></a>
+              
+            </div>
+            <div class="col">
+              <ul type="none"><h6 style="color: white;">ABOUT US</h6>
+                <a href="" style="color: rgb(148, 148, 148);"><li>Our Mission</li></a>
+                <a href="" style="color: rgb(148, 148, 148);"><li>Programs</li></a>
+                <a href="" style="color: rgb(148, 148, 148);"><li>Brands</li></a>
+                <a href="" style="color: rgb(148, 148, 148);"><li>Blogs</li></a>
+              </ul>
+            </div>
+            <div class="col">
+              <ul type="none"><h6 style="color: white;">HELP</h6>
+                <a href="" style="color: rgb(148, 148, 148);"><li>Contact Us</li></a>
+                <a href="" style="color: rgb(148, 148, 148);"><li>Quick Links</li></a>
+                <a href="" style="color: rgb(148, 148, 148);"><li>FAQs</li></a>
+              </ul>
+            </div>
+            <div class="col">
+              <h5 style="color: white;">Sign up here</h5>
+              <br>
+              <form>
+                <div class="row mb-3">
+                  <label for="inputEmail3" class="col-sm-2 col-form-label" style="color: white;">Email</label>
+                  
+                  <div class="col-sm-10">
+                    <input type="email" class="form-control" id="inputEmail3">
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-light">Sign in</button>
+              </form>
+            </div>
+          </div>
+        </div>
+        <hr style="width: 80vw; margin-left: auto; margin-right: auto;">
+        <div class="row r4">
+          <div class="col-md-6">Copyright © 2023, HealthKart.com, or its affiliates</div>
+          <div class="col-md-6 qw">
+            <a href="" style="color: rgb(148, 148, 148);"><div class="q">Terms and Conditions</div></a>|
+            <a href="" style="color: rgb(148, 148, 148);"><div class="q">Delivery Policy</div></a>|
+            <a href="" style="color: rgb(148, 148, 148);"><div class="q">Privacy Policy</div></a>|
+            <a href="" style="color: rgb(148, 148, 148);"><div class="q">Returns Policy</div></a>
+          </div>
+        </div>
+      </section>
+      
+
+      <script>
+        $('.owl-carousel').owlCarousel({
+            loop: true,
+            margin: 10,
+            nav: true,
+            autoplay: true,
+            autoplayTimeout: 3000,
+            smartSpeed: 1500,
+            animateIn: 'linear',
+            animateOut: 'linear',
+            autoplayHoverPause: true,
+            responsive: {
+                0: {
+                    items: 2
+                },
+                600: {
+                    items: 5
+                },
+                1000: {
+                    items: 7
+                }
+            }
+        })
+    </script>
+
+    <!-- <script>
+      $(document).ready(function(){
+          $(".get").click(function(){
+            $(".hrt").toggle()
+            $(".hert").toggle()
+          })
+        })
+    </script> -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+.l1{
+    background-color: rgba(46, 173, 182, 0.5);
+}
+.s1{
+    background-color: white;
+    /* height: 100px; */
+    margin-top: 2vh;
+    padding: 3vh 6vw 5vh;
+}
+.r1{
+    margin-top: 3vh;
+}
+.card-title, .hin, .pinl{
+    display: inline;
+}
+.hin{
+    color: rgb(148, 148, 148);
+    margin-left: 1vw;
+    text-decoration: line-through;
+}
+.pinl{
+    color: rgb(0, 167, 97);
+    margin-left: 1vw;
+}
+.s2{
+    margin-top: 1vh;
+    background-color: white;
+    padding:5vh 7vw 4vh;
+}
+
+.divm{
+    margin: 0.7vw;
+    width: 20vw;
+    border-radius: 10px;
+}
+.divm1, .divm2, .divm3, .divm4{
+    width: 20vw;
+}
+.s3{
+    margin-top: 1vh;
+    background-color: white;
+    padding:3vh 7vw 4vh;
+}
+.r3{
+    padding: 0 1vw;
+}
+.e{
+    margin: 0.75vh;
+    width: 20vw;
+    border-radius: 10px;
+}
+.e1, .e2, .e3, .e4{
+    width: 20vw;
+}
+.s4{
+    background-color: white;
+    margin-top: 1vh;
+    padding: 8vh 8vw 4vh;
+}
+.brd{
+    border-radius: 10px;
+}
+.s5, .s6, .s7{
+    background-color: white;
+    margin-top: 1vh;
+    padding: 4vh 8vw 4vh;
+}
+.iii{
+    margin: 2vh 0;
+}
+.hhh{
+    font-size: larger;
+}
+.ppp{
+    color: gray ;
+}
+.s7{
+    background-color: rgb(14, 32, 30);
+    color: rgb(148, 148, 148);
+}
+.r4{
+    padding: 0 2.5vh;
+    color: rgb(148, 148, 148);
+}
+.qw{
+    display: flex;
+    padding-left: 1.7vw;
+    /* text-align: right; */
+}
+.q{
+    padding:0 5px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+a:visited{
+    color: black;
+}
+.hrt{
+    color: rgb(161, 160, 160);
+    font-size: 3.5vh;
+    position: absolute;
+    top: 1vw;
+    right: 1vw;
+    /* display: none; */
+}
+.hert{
+    color: #ec1212;
+    font-size: 3.5vh;
+    position: absolute;
+    top: 1vw;
+    right: 1vw;
+}
+.hrt:hover{
+    color: #ec1212;
+}
+#fgh:hover{
+    box-shadow: orange 0px 30px 80px -12px inset, orange 0px 18px 80px -18px inset;
+}
+#fgh:hover #car {
+color: white;
+}
+#fgh:hover .dgp {
+color: white;
+}
+#gif:hover{
+    color: black;
+}
+#gif{
+    color: rgb(175, 174, 174); font-size: 1.5em;
+}
+
+/* #car:hover{
+   color: white;
+} */
